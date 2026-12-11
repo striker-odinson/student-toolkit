@@ -1,4 +1,4 @@
-print("STUDENT TOOLKIT - MASTER VERSION")
+print("STUDENT TOOLKIT")
 
 name = input("Enter student name: ")
 
