@@ -1,4 +1,4 @@
-print("STUDENT TOOLKIT")
+print("STUDENT TOOLKIT - CGPA VERSION")
 
 name = input("Enter student name: ")
 
