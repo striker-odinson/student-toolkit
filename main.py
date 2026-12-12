@@ -10,3 +10,5 @@ average = (marks1 + marks2 + marks3) / 3
 
 print("Student:", name)
 print("Average marks:", average)
+
+#Updated directly on github
